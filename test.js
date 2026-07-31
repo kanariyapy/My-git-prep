@@ -1,0 +1,1 @@
+console.log("Acode and Termux are connected!");
